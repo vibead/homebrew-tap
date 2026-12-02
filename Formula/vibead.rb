@@ -1,8 +1,8 @@
 class Vibead < Formula
   desc "Clearly labelled sponsored lines while your AI agent works"
   homepage "https://github.com/vibead/cli"
-  version "0.1.0-beta.46"
-  # caveats-for: 0.1.0-beta.46
+  version "0.1.0-beta.47"
+  # caveats-for: 0.1.0-beta.47
   # The caveats and brew test below were written for that version. update-formula.sh
   # never moves the formula past it, and the "Formula check" workflow stays red until
   # the formula ships it: change the caveats in a reviewed tap PR, then this line.
@@ -10,20 +10,20 @@ class Vibead < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/vibead/cli/releases/download/v0.1.0-beta.46/vibead-beta-0.1.0-beta.46-darwin-arm64.tar.gz"
-      sha256 "677b84fda47916bc7664cb67b089e5355ad73a3643ca6937e854b0a0d005fbab"
+      url "https://github.com/vibead/cli/releases/download/v0.1.0-beta.47/vibead-beta-0.1.0-beta.47-darwin-arm64.tar.gz"
+      sha256 "acc7e97e5feb2a58d9974a201e31dd0917c9f83b3d27a59a610b45582314e6c1"
     end
     on_intel do
-      url "https://github.com/vibead/cli/releases/download/v0.1.0-beta.46/vibead-beta-0.1.0-beta.46-darwin-x64.tar.gz"
-      sha256 "a53dd195a64355f461a46d61fb8e73e6e27561ae85989141586508874cec7b03"
+      url "https://github.com/vibead/cli/releases/download/v0.1.0-beta.47/vibead-beta-0.1.0-beta.47-darwin-x64.tar.gz"
+      sha256 "1dcf547fe0b517c2430fca0d2ae10b0ac902cc4baf7890dc89f0ad0cb3648ba0"
     end
   end
 
   on_linux do
     depends_on arch: :x86_64
     on_intel do
-      url "https://github.com/vibead/cli/releases/download/v0.1.0-beta.46/vibead-beta-0.1.0-beta.46-linux-x64.tar.gz"
-      sha256 "f35d6c47974e25748d284568e27236948f6495dc0b9bebf483da6baf67fcdb87"
+      url "https://github.com/vibead/cli/releases/download/v0.1.0-beta.47/vibead-beta-0.1.0-beta.47-linux-x64.tar.gz"
+      sha256 "d15b9b5538515a7fc93926a17ae0a701a9f6f88aa67310fbc3c4a58e00cfdf88"
     end
   end
 
